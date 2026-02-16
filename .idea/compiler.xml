@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="reactive-vs-traditional.app" target="21" />
+      <module name="reactive-vs-traditional.app.main" target="21" />
+      <module name="reactive-vs-traditional.app.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="reactive" options="-parameters" />
+      <module name="reactive-vs-traditional.reactive" options="-parameters" />
+      <module name="reactive-vs-traditional.reactive.main" options="-parameters" />
+      <module name="reactive-vs-traditional.reactive.test" options="-parameters" />
+      <module name="reactive-vs-traditional.traditional" options="-parameters" />
+      <module name="reactive-vs-traditional.traditional.main" options="-parameters" />
+      <module name="reactive-vs-traditional.traditional.test" options="-parameters" />
+      <module name="reactive.main" options="-parameters" />
+      <module name="reactive.test" options="-parameters" />
+      <module name="traditional" options="-parameters" />
+      <module name="traditional.main" options="-parameters" />
+      <module name="traditional.test" options="-parameters" />
+    </option>
+  </component>
+</project>
